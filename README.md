@@ -1,6 +1,12 @@
 # tuto_proxmox_domotique_pc
 Mise en place du serveur domotique sur pc
 
+## Import 
+```txt
+# installer et détecter les sondes matérielles
+apt update && apt install -y lm-sensors
+```
+
 ## Configuration 
 
 ### Notification au boot
