@@ -5,6 +5,8 @@ Mise en place du serveur domotique sur pc
 ```txt
 # installer et détecter les sondes matérielles
 apt update && apt install -y lm-sensors
+sensors-detect # /!\ coretemp par défaut (NO),
+
 ```
 
 ## Configuration 
