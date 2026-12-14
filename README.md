@@ -1,6 +1,23 @@
 # tuto_proxmox_domotique_pc
 Mise en place du serveur domotique sur pc
 
+## BIOS
+Advanced → System Options
+Activer : 
+☑ Virtualization Technology (VTx)
+et/ou
+☑ Virtualization Technology for Directed I/O (VT-d)
+
+Advanced → Secure Boot Configuration
+UEFI        → OUI ✅
+Legacy/CSM  → NON ✅
+Secure Boot → NON ✅
+Ce qui nous intéresse surtout est de privilégier UEFI plutôt que Legacy.
+
+Advanced → Boot Options
+USB Storage Boot : Enabled ✅
+Ça nous servira pour démarrer la clé USB d'installation Proxmox.
+
 ## Import 
 ```txt
 # installer et détecter les sondes matérielles
