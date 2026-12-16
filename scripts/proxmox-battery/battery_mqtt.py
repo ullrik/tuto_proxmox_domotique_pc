@@ -66,8 +66,10 @@ def read_battery():
         return round(value, digits) if value is not None else None
 
     return {
+        "time_to_full": rounded("time to full", 2),
         "percentage": rounded("percentage", 1),
         "status": raw.get("state"),
+        "warning_level": raw.get("warning-level"),
         "health": rounded("capacity", 1),
         "energy": rounded("energy"),
         "energy_full": rounded("energy-full"),
@@ -79,6 +81,11 @@ def read_battery():
 
 
 SENSORS = {
+    "time_to_full": {
+        "name": "Temps avant charge complète",
+        "unit_of_measurement": "h",
+        "state_class": "measurement"
+    },
     "percentage": {
         "name": "Charge",
         "unit_of_measurement": "%",
@@ -87,6 +94,9 @@ SENSORS = {
     },
     "status": {
         "name": "État"
+    },
+    "warning_level": {
+        "name": "Niveau d'alerte"
     },
     "health": {
         "name": "Santé",
