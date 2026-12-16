@@ -51,6 +51,11 @@ apt install upower
 apt install upower
 ```
 
+#### Remonté via MQTT (pour HA)
+```txt
+apt install mosquitto-clients -y
+```
+
 ### Notification au boot
 Dans un répertoire "scripts" :
 ```txt
