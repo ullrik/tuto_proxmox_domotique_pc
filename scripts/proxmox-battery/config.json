@@ -1,0 +1,7 @@
+{
+  "mqtt_host": "192.168.1.100",
+  "mqtt_port": 1883,
+  "mqtt_user": "UTILISATEUR_MQTT",
+  "mqtt_password": "MOT_DE_PASSE_MQTT",
+  "interval": 30
+}
