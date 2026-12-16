@@ -67,6 +67,7 @@ def read_battery():
 
     return {
         "time_to_full": rounded("time to full", 2),
+        "time_to_empty": rounded("time to empty", 2),
         "percentage": rounded("percentage", 1),
         "status": raw.get("state"),
         "warning_level": raw.get("warning-level"),
@@ -83,6 +84,11 @@ def read_battery():
 SENSORS = {
     "time_to_full": {
         "name": "Temps avant charge complète",
+        "unit_of_measurement": "h",
+        "state_class": "measurement"
+    },
+        "time_to_empty": {
+        "name": "Autonomie restante",
         "unit_of_measurement": "h",
         "state_class": "measurement"
     },
