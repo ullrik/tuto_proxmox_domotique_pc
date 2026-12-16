@@ -87,7 +87,7 @@ SENSORS = {
         "unit_of_measurement": "h",
         "state_class": "measurement"
     },
-        "time_to_empty": {
+    "time_to_empty": {
         "name": "Autonomie restante",
         "unit_of_measurement": "h",
         "state_class": "measurement"
