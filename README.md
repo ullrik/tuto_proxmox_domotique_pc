@@ -51,11 +51,26 @@ apt install upower
 apt install upower
 ```
 
-#### Remonté via MQTT (pour HA)
+#### Remonté batterie via MQTT (pour HA)
 ```txt
 apt install mosquitto-clients -y
 apt install python3-paho-mqtt -y
-
+```
+```txt
+mkdir -p /opt/proxmox-battery
+```
+Après avoir repris les fichiers du repertoire proxmox-battery
+```txt
+mkdir -p /opt/proxmox-battery
+chmod 600 /opt/proxmox-battery/config.json
+chmod 755 /opt/proxmox-battery/battery_mqtt.py
+```
+Après avoir repris le fichier proxmox-battery.service dans /etc/systemd/system/proxmox-battery.service
+```txt
+systemctl daemon-reload
+systemctl enable --now proxmox-battery.service
+systemctl status proxmox-battery.service
+journalctl -u proxmox-battery.service -f
 ```
 
 ### Notification au boot
