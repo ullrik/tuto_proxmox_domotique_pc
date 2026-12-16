@@ -54,6 +54,8 @@ apt install upower
 #### Remonté via MQTT (pour HA)
 ```txt
 apt install mosquitto-clients -y
+apt install python3-paho-mqtt -y
+
 ```
 
 ### Notification au boot
