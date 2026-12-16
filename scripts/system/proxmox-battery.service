@@ -1,0 +1,17 @@
+[Unit]
+Description=Proxmox Battery MQTT Publisher
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/proxmox-battery/battery_mqtt.py
+WorkingDirectory=/opt/proxmox-battery
+
+Restart=always
+RestartSec=10
+
+User=root
+
+[Install]
+WantedBy=multi-user.target
