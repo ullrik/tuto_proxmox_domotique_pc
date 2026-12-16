@@ -41,6 +41,16 @@ sensors-detect # /!\ coretemp par défaut (NO),
 
 ## Configuration 
 
+### Température CPU
+```txt
+apt install upower
+```
+
+### Batterie
+```txt
+apt install upower
+```
+
 ### Notification au boot
 Dans un répertoire "scripts" :
 ```txt
